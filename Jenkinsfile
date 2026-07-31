@@ -1,6 +1,9 @@
-pipeline {
-    agent any
-
+rsync -rv --delete \
+  --no-times \
+  --omit-dir-times \
+  --no-perms \
+  --no-owner \
+  --no-group \
     options {
         timestamps()
         disableConcurrentBuilds()
