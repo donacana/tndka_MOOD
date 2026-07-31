@@ -1,9 +1,6 @@
-rsync -rv --delete \
-  --no-times \
-  --omit-dir-times \
-  --no-perms \
-  --no-owner \
-  --no-group \
+pipeline {
+    agent any
+
     options {
         timestamps()
         disableConcurrentBuilds()
@@ -49,7 +46,12 @@ rsync -rv --delete \
 
                     mkdir -p "${APP_DIR}"
 
-                    rsync -av --delete \
+                    rsync -rv --delete \
+  --no-times \
+  --omit-dir-times \
+  --no-perms \
+  --no-owner \
+  --no-group \
                       --exclude='.git/' \
                       --exclude='.env' \
                       --exclude='backend/.venv/' \
