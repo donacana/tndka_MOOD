@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+
+backend/.venv/
+frontend/node_modules/
+node_modules/
+
+__pycache__/
+*.pyc
+.idea/
+
+postgres_data/
+n8n_data/
+uploads/
+.env

@@ -1,0 +1,79 @@
+[
+  {
+    "title": "'Round Midnight",
+    "artist": "Thelonious Monk",
+    "reason": "밤의 정적과 느린 사유에 어울리는 재즈 스탠더드",
+    "tags": [
+      "밤",
+      "고독",
+      "야간의 정적",
+      "멜랑콜리"
+    ]
+  },
+  {
+    "title": "Blue in Green",
+    "artist": "Miles Davis",
+    "reason": "낮은 채도와 서늘한 여백을 살리는 모달 재즈",
+    "tags": [
+      "서늘한 거리감",
+      "차분함",
+      "멜랑콜리",
+      "비"
+    ]
+  },
+  {
+    "title": "My Favorite Things",
+    "artist": "John Coltrane",
+    "reason": "반복되는 리듬이 일상과 비현실의 경계를 흔드는 곡",
+    "tags": [
+      "긴장된 대비",
+      "선명한 생동감",
+      "기차",
+      "거리"
+    ]
+  },
+  {
+    "title": "Misty",
+    "artist": "Erroll Garner",
+    "reason": "흐릿한 빛과 회상 장면에 자연스럽게 이어지는 피아노 트랙",
+    "tags": [
+      "따뜻한 회상",
+      "나른함",
+      "창가",
+      "커피잔"
+    ]
+  },
+  {
+    "title": "Naima",
+    "artist": "John Coltrane",
+    "reason": "넓은 공간감과 고요한 집중을 유지하는 느린 발라드",
+    "tags": [
+      "바다",
+      "고요하고 평면적인 공간",
+      "차분함",
+      "고독"
+    ]
+  },
+  {
+    "title": "Autumn Leaves",
+    "artist": "Cannonball Adderley",
+    "reason": "익숙한 선율이 상실과 따뜻한 기억을 함께 떠올리게 하는 곡",
+    "tags": [
+      "따뜻한 회상",
+      "멜랑콜리",
+      "빈 의자",
+      "비"
+    ]
+  },
+  {
+    "title": "In a Sentimental Mood",
+    "artist": "Duke Ellington & John Coltrane",
+    "reason": "정적인 실내와 늦은 밤의 감정선을 부드럽게 연결하는 듀엣",
+    "tags": [
+      "정적인 실내",
+      "밤",
+      "나른함",
+      "커피잔"
+    ]
+  }
+]
